@@ -1,5 +1,8 @@
 Natives which can be used with other plugins to expand "Luck Mod" - more descriptive information about each native can be found in "* [addons/amxmodx/scripting/include/luck.inc](https://github.com/swmpdg/Luck-Mod-API/blob/master/addons/amxmodx/scripting/include/luck.inc)" as well as comments in luck_core.sma file.
 
+1. in_debug()
+1. has_loaded(id)
+1. is_loaded(id)
 1. is_lucky(id)
 1. is_unlucky(id)
 1. has_luck(id)
