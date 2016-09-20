@@ -2,30 +2,30 @@ Commands (and stats saving) in example plugin "[/addons/amxmodx/scripting/luck_h
 
 ***
 
-command:
+**command:**
 
 amx_setluck "Playername" "Value"
 
-description:
+**description:**
 
-Set's players luck to this value and save the stats.
+_Set's players luck to this value and save the stats._
 
 ***
 
-command:
+**command:**
 
 amx_addluck "Playername" "Value"
 
-description:
+**description:**
 
-Adds luck to player
+_Adds luck to player_
 
 ***
 
-command:
+**command:**
 
 amx_removeluck "Playername" "Value"
 
-description:
+**description:**
 
-Removes luck from player
+_Removes luck from player_
